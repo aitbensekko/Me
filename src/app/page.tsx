@@ -12,6 +12,7 @@ import ScrambleText from '../components/ScrambleText';
 import CustomCursor from '../components/CustomCursor';       // [NEW]
 import ScrollProgress from '../components/ScrollProgress';   // [NEW]
 import NoiseOverlay from '../components/NoiseOverlay';       // [NEW]
+import Stars from '../components/Stars';                     // [NEW]
 
 export default function Home() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -115,6 +116,7 @@ export default function Home() {
 
   return (
     <>
+      <Stars />          {/* [NEW] */}
       <CustomCursor />    {/* [NEW] */}
       <ScrollProgress />  {/* [NEW] */}
       <NoiseOverlay />    {/* [NEW] */}
